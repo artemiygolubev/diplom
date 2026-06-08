@@ -1,0 +1,80 @@
+.banner {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(../images/image\ 111.webp) center / cover;
+}
+.banner__content {
+    display: flex;
+    flex-direction: column;
+    gap: 4.44rem;
+}
+.banner__title {
+    font-size: var(--hero-title-size);
+    color: var(--white-text-color);
+    align-self: center;
+}
+.banner__text {
+    font-size: var(--h2-font-size);
+    color: var(--white-text-color);
+    align-self: center;
+}
+.categories {
+    margin: 5.55rem auto;
+}
+.categories__title {
+    font-size: var(--h3-font-size);
+    margin-bottom: 5.55rem;
+}
+.categories__cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px,1fr));
+    gap: 1.11rem;
+}
+.categories-card {
+    border-radius: var(--border-radius);
+    height: 65vh;
+    max-height: 590px;
+    min-height: 320px;
+    display: flex;
+    align-items: flex-end;
+}
+.categories-card__content {
+    padding: 1.66rem 1.11rem;
+    color: var(--white-text-color);
+    display: flex;
+    flex-direction: column;
+    gap: 1.66rem;
+}
+.categories-card__title {
+    font-size: var(--h3-font-size);
+}
+.categories-card__text {
+    font-size: var(--font-size-base);
+}
+.categories-card--banya {
+    background: url(../images/Frame\ 15.webp) center / cover;
+}
+.categories-card--rest {
+    background: url(../images/Frame\ 16.webp) center / cover;
+}
+.categories-card--grill {
+    background: url(../images/Frame\ 14.webp) center / cover;
+}
+.categories-card--events {
+    background: url(../images/Frame\ 141.webp) center / cover;
+}
+.categories-card--cycling {
+    background: url(../images/Frame\ 24.webp) center / cover;
+}
+.categories-card--fishing {
+    background: url(../images/Frame\ 233.webp) center / cover;
+}
+.categories-card--beach {
+    background: url(../images/Frame\ 231.webp) center / cover;
+}
+.categories-card--excursions {
+    background: url(../images/Frame\ 232.webp) center / cover;
+}

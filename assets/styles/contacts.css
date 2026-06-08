@@ -1,0 +1,16 @@
+.map {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 2.77rem;
+}
+.map__api {
+    width: 70%;
+}
+.contacts {
+    margin-bottom: 5.55rem;
+}
+.contacts__title {
+    font-size: var(--h3-font-size);
+    margin-bottom: 2.77rem;
+}

@@ -1,0 +1,88 @@
+.catalog {
+    margin-top: 5.6rem;
+    margin-bottom: 5.6rem;
+}
+.catalog__title {
+    font-size: var(--h1-font-size);
+    text-align: center;
+    margin-bottom: 5rem;
+}
+.catalog__nav {
+    margin-bottom: 5.6rem;
+}
+.catalog__filter-list {
+    display: flex;
+    align-items: center;
+    gap: 4.44rem;
+}
+.catalog__filter-item {
+    transition: transform var(--transition-duration) ease;
+}
+.catalog__filter-button {
+    padding: 0;
+    margin: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font: inherit;
+    font-size: var(--h3-font-size);
+    display: flex;
+    gap: .55rem;
+}
+.catalog__filter-chevron {
+    transition: transform var(--transition-duration) ease;
+}
+.catalog__filter-item:hover .catalog__filter-chevron {
+    transform: rotate(180deg);
+    transition: var(--transition-duration) ease;
+}
+.catalog__filter-count {
+    font-size: var(--h3-font-size);
+    display: flex;
+    align-items: center;
+    gap: .55rem;
+}
+
+
+.catalog__cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    gap: 1.11rem;
+}
+.card {
+    border-radius: var(--border-radius);
+    box-shadow: 0 0 8px rgba(0, 0, 0, .25);
+    padding: 1.11rem 0.95rem;
+    max-width: 560px;
+}
+.card__image {
+    width: 100%;
+    border-radius: var(--border-radius);
+    height: auto;
+    max-height: 352px;
+    object-fit: cover;
+}
+.card__content {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1.7rem;
+}
+.card__name {
+    font-size: var(--h3-font-size);
+}
+.card__footer {
+    margin-top: 4.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.card__price {
+    font-size: var(--h3-font-size);
+    font-weight: 600;
+}
+.card__button {
+    background-color: var(--accent-color);
+    border: none;
+    padding: 1.6rem 4.22rem;
+}

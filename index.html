@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/styles/global.css">
+    <link rel="stylesheet" href="assets/styles/header.css">
+    <link rel="stylesheet" href="assets/styles/index.css">
+    <link rel="stylesheet" href="assets/styles/footer.css">
+    <!-- <link rel="stylesheet" href="assets/styles/style.css"> -->
+    <title>Document</title>
+</head>
+<body>
+    <header class="header">
+        <div class="header__container container">   
+            <a href="index.html" class="header__logo logo">
+                <img src="assets/images/Logo.svg" alt="Логотип" class="logo__image">
+                <span class="logo__text">Волна</span>
+            </a>
+    
+            <nav class="header__nav">
+                <div class="close-burger"></div>
+                <ul class="header__menu">
+                    <li class="header__menu-item">
+                        <a class="header__menu-link" href="contacts.html">Контакты</a>
+                    </li>
+                    <li class="header__menu-item header__menu-item--dropdown">
+                        <a  
+                            href="catalog.html" 
+                            class="header__menu-link header__menu-link--dropdown">
+                            Проживание</a>
+                        <img src="assets/images/chevron_icon.svg" alt="стрелочка" class="header__menu-img">
+    
+                        <ul class="dropdown-menu">
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Домики</a>
+                            </li>
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Комнаты</a>
+                            </li>
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Коттеджи</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="header__menu-item header__menu-item--dropdown">
+                        <a 
+                            href="categories.html" 
+                            class="header__menu-link header__menu-link--dropdown">
+                            Чем заняться</a>
+                        <img src="assets/images/chevron_icon.svg" alt="стрелочка" class="header__menu-img">
+    
+                        <ul class="dropdown-menu">
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Бани</a>
+                            </li>
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Йога</a>
+                            </li>
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Мангальные зоны</a>
+                            </li>
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Мероприятия</a>
+                            </li>
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Рыбалка</a>
+                            </li>
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Прогулки по лесу</a>
+                            </li>
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Велопрогулки</a>
+                            </li>
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Пляж</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="header__menu-item">
+                        <a href="login.html" class="header__menu-link header__personal-link">
+                            <img 
+                                src="assets/images/my-account_icon.svg" 
+                                alt="иконка личного кабинета" 
+                                class="header__personal-img">
+                            <span class="header__personal-text">Личный кабинет</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="header__burger burger">
+                <span class="burger__element"></span>
+                <span class="burger__element"></span>
+                <span class="burger__element"></span>
+            </div>
+        </div>
+    </header>
+    <section class="hero">
+        <div class="hero__slider">
+            <div class="controls"></div>
+            <div class="hero__slides">
+                <div class="hero__slide">
+                    <img src="assets/images/slider_image1.webp" alt="Баннер" class="hero__image">
+                </div>
+                <div class="hero__slide">
+                    <img src="assets/images/slider_image2.webp" alt="Баннер" class="hero__image">
+                </div>
+            </div>
+            <div class="hero__content">
+                <h1 class="hero__title">База отдыха "Волна"</h1>
+                <p class="hero__text">Твой отдых у воды </p>
+            </div>
+        </div>
+    </section>
+    <section class="about container">
+        <div class="about__content">
+            <h2 class="about__title">О нас</h2>
+            <p class="about__text">
+                База отдыха — это идеальное место для тех, 
+                кто хочет отдохнуть от суеты города и насладиться природой. 
+                Мы расположены в живописном уголке, окружённом сосновыми лесами 
+                и чистыми озёрами, где свежий воздух и тишина помогают 
+                восстановить силы и душевное равновесие
+            </p>
+            <p class="about__text">
+                Наш комплекс предлагает комфортное размещение, 
+                разнообразные развлечения и уютную атмосферу 
+                для семейного отдыха, корпоративных мероприятий 
+                и активного отдыха с друзьями. 
+                Мы заботимся о каждом госте, предлагая высокий уровень сервиса 
+                и индивидуальный подход. Приглашаем вас провести 
+                незабываемые моменты с нами!
+            </p>
+        </div>
+        <div class="about__image">
+            <img src="assets/images/about_us_image.webp" alt="Картинка о нас" loading="lazy" class="about__image-img">
+        </div>
+    </section>
+    <section class="services container">
+        <div class="services__header">
+            <h2 class="services__title">Услуги</h2>
+            <a href="#" class="services__header-button button button--transparent">
+                Смотреть больше
+            </a>
+        </div>
+        <div class="services__cards">
+
+            <div class="card card--banya">
+                <div class="card__content">
+                    <h3 class="card__title">Бани</h3>
+                    <p class="card__text">
+                        Треск дров, мягкий пар и звезды над головой. 
+                        Идеально после долгой прогулки или рыбалки
+                    </p>
+                </div>
+            </div>
+
+            <div class="card card--rest">
+                <div class="card__content">
+                    <h3 class="card__title">Активный отдых</h3>
+                    <p class="card__text">
+                        Рыбалка, прогулки по лесу, велопоездки.
+                        Каждый найдёт занятие по душе
+                    </p>
+                </div>
+            </div>
+
+            <div class="card card--grill">
+                <div class="card__content">
+                    <h3 class="card__title">Мангальные зоны</h3>
+                    <p class="card__text">
+                        Треск дров, запах дымка и шашлыки на углях.
+                        Идеально для вечерних посиделок с друзьями.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card card--events">
+                <div class="card__content">
+                    <h3 class="card__title">Мероприятия</h3>
+                    <p class="card__text">
+                        Тёплые вечера, уютная компания и 
+                        яркие впечатления. Отдыхай активнее
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="banner-service">
+        <div class="banner-service__content">
+            <h2 class="banner-service__title">Предоставление банных услуг</h2>
+            <a href="#" class="banner-service__button">
+                Посмотреть
+            </a>
+        </div>
+    </section>
+    <footer class="footer container">
+        <div class="footer__content">
+            <a href="#" class="footer__logo logo">
+                <img src="assets/images/Logo.svg" alt="Логотип" class="footer__logo-image">
+            </a>
+            <div class="footer__right-side">
+                <nav class="footer__nav">
+                    <ul class="footer__menu">
+                        <li class="footer__item">
+                            <a href="" class="footer__link">Чем заняться?</a>
+                        </li>
+                        <li class="footer__item">
+                            <a href="" class="footer__link">Контакты</a>
+                        </li>
+                        <li class="footer__item">
+                            <a href="" class="footer__link">Проживание</a>
+                        </li>
+                        <li class="footer__item">
+                            <a href="" class="footer__link">Бани</a>
+                        </li>
+                        <li class="footer__item">
+                            <a href="" class="footer__link">Номера</a>
+                        </li>
+                        <li class="footer__item">
+                            <a href="" class="footer__link">Домики</a>
+                        </li>
+                        <li class="footer__item">
+                            <a href="" class="footer__link">Бронирование</a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="footer__contact">
+                    <h3 class="footer__contact-title">Свяжитесь с нами</h3>
+                    <div class="footer__social">
+                        <ul class="footer__social-list">
+                            <li class="footer__social-item">
+                                <a href="#" class="footer__social-link">vk</a>
+                            </li>
+                            <li class="footer__social-item">
+                                <a href="#" class="footer__social-link">tg</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="footer__phones">
+                        <div class="footer__phones-block">
+                            <h4 class="footer__phones-title">Для сотрудничества</h4>
+                            <a href="#" class="footer__phone">+79299999999</a>
+                        </div>
+                        <div class="footer__phones-block">
+                            <h4 class="footer__phones-title">Предварительная запись</h4>
+                            <a href="#" class="footer__phone">+79299999999</a>
+                        </div>
+                    </div>
+                    <p class="footer__work-time">Время работы: круглосуточно</p>
+                    
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="assets/js/index.js" defer></script>
+</body>
+</html>

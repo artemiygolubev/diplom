@@ -1,0 +1,74 @@
+@font-face {
+    font-family: 'montserrat';
+    src: url(../fonts/Montserrat-VariableFont_wght.woff2) format(woff2);
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'montserrat';
+    src: url(../fonts/Montserrat-Italic-VariableFont_wght.woff2) format(woff2);
+    font-weight: 100 900;
+    font-style: italic;
+    font-display: swap;
+}
+:root {
+    --main-color: #4C8989;
+    --accent-color: #F9B246;
+    --accent-bright-color: #F8EB44;
+    --white-color: white;
+    --bg-color: white;
+    --black-text-color: black;
+    --white-text-color: white;
+
+    --hero-title-size: clamp(40px, 40px + 24 * ((100vw - 375px) / (1920 - 375)), 64px);
+    --h1-font-size: clamp(32px, 32px + 8 * ((100vw - 375px) / (1920 - 375)), 40px);
+    --h2-font-size: clamp(28px, 28px + 8 * ((100vw - 375px) / (1920 - 375)), 36px);
+    --h3-font-size: clamp(20px, 20px + 4 * ((100vw - 375px) / (1920 - 375)), 24px);
+    --font-size-base: clamp(14px, 14px + 4 * ((100vw - 375px) / (1920 - 375)), 18px);
+    --font-size-small: clamp(12px, 12px + 2 * ((100vw - 375px) / (1920 - 375)), 14px);
+
+    --transition-duration: .4s;
+
+    --border-radius: 20px;
+}
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    font-size: var(--font-size-base);
+}
+body {
+    font-family: 'montserrat', Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    min-height: 100vh;
+}
+
+.container {
+    padding: 0 10%;
+}
+a {
+    text-decoration: none;
+    cursor: pointer;
+    color: var(--black-text-color);
+}
+ul {
+    list-style: none;
+}
+
+/*СТИЛИ ДЛЯ КНОПКИ*/
+
+.button {
+    border-radius: var(--border-radius);
+    color: var(--black-text-color);
+    font-size: var(--font-size-base);
+    transition: background-color var(--transition-duration) ease;   
+}
+.button:hover {
+    background-color: var(--accent-bright-color);
+    transition: var(--transition-duration);
+    cursor: pointer;
+}
+

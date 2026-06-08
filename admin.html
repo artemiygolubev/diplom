@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/styles/global.css">
+    <link rel="stylesheet" href="assets/styles/header.css">
+    <link rel="stylesheet" href="assets/styles/admin.css">
+    <link rel="stylesheet" href="assets/styles/footer.css">
+    <title>Document</title>
+</head>
+<body>
+    <header class="header">
+        <div class="header__container container">   
+            <a href="index.html" class="header__logo logo">
+                <img src="assets/images/Logo.svg" alt="Логотип" class="logo__image">
+                <span class="logo__text">Волна</span>
+            </a>
+    
+            <nav class="header__nav">
+                <ul class="header__menu">
+                    <li class="header__menu-item">
+                        <a class="header__menu-link" href="#">Контакты</a>
+                    </li>
+                    <li class="header__menu-item header__menu-item--dropdown">
+                        <a href="catalog.html" class="header__menu-link header__menu-link--dropdown">Проживание</a>
+                        <img src="assets/images/chevron_icon.svg" alt="стрелочка" class="header__menu-img">
+    
+                        <ul class="dropdown-menu">
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Домики</a>
+                            </li>
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Комнаты</a>
+                            </li>
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Коттеджи</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="header__menu-item header__menu-item--dropdown">
+                        <a href="#" class="header__menu-link header__menu-link--dropdown">Чем заняться</a>
+                        <img src="assets/images/chevron_icon.svg" alt="стрелочка" class="header__menu-img">
+    
+                        <ul class="dropdown-menu">
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Бани</a>
+                            </li>
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Йога</a>
+                            </li>
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Мангальные зоны</a>
+                            </li>
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Мероприятия</a>
+                            </li>
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Рыбалка</a>
+                            </li>
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Прогулки по лесу</a>
+                            </li>
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Велопрогулки</a>
+                            </li>
+                            <li class="dropdown-menu__item">
+                                <a href="#" class="dropdown-menu__link">Пляж</a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section class="greeting container">
+        <h2 class="greeting__title">Рады вас видеть, Админ</h2>
+        <div class="greeting__info-blocks">
+            <div class="greeting__info-block info-block">
+                <div class="info-block__header">
+                    <img 
+                        src="assets/images/users_icon.svg"
+                        alt="Иконка пользователя"
+                        class="info-block__img">
+                    
+                    <span class="info-block__count">50</span>
+                </div>
+                <div class="info-block__footer">
+                    <span class="info-block__count">Пользователей</span>
+                </div>
+            </div>
+            <div class="greeting__info-block info-block">
+                <div class="info-block__header">
+                    <img 
+                        src="assets/images/edit.svg"
+                        alt="Иконка записи"
+                        class="info-block__img">
+                    
+                    <span class="info-block__count">50</span>
+                </div>
+                <div class="info-block__footer">
+                    <span class="info-block__count">Записей</span>
+                </div>
+            </div>
+            <div class="greeting__info-block info-block">
+                <div class="info-block__header">
+                    <img 
+                        src="assets/images/chevron_icon.svg"
+                        alt="Иконка успеха"
+                        class="info-block__img">
+                    
+                    <span class="info-block__count">50</span>
+                </div>
+                <div class="info-block__footer">
+                    <span class="info-block__count">Новых записей</span>
+                </div>
+            </div>
+            <div class="greeting__info-block info-block">
+                <div class="info-block__header">
+                    <img 
+                        src="assets/images/chevron_icon.svg"
+                        alt="Иконка успеха"
+                        class="info-block__img">
+                    
+                    <span class="info-block__count">50</span>
+                </div>
+                <div class="info-block__footer">
+                    <span class="info-block__count">Свободных записей</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bookings container">
+        <h2 class="bookings__title">Последние брони</h2>
+        <table class="bookings__table">
+            <thead class="table__header">
+                <tr class="table__title">
+                    <th class="table__title-text">ID пользователя</th>
+                    <th class="table__title-text">Имя</th>
+                    <th class="table__title-text">Телефон</th>
+                    <th class="table__title-text">Дом</th>
+                    <th class="table__title-text">Заезд</th>
+                    <th class="table__title-text">Выезд</th>
+                    <th class="table__title-text">Статус</th>
+                    <th class="table__title-text">Действие</th>
+                </tr>
+            </thead>
+            <tr class="table__line">
+                <td class="table__text">25</td>
+                <td class="table__text">Михаил</td>
+                <td class="table__text">+79999999999</td>
+                <td class="table__text">Дом</td>
+                <td class="table__text">27.05.2026</td>
+                <td class="table__text">29.05.2026</td>
+                <td class="table__text">Неактивен</td>
+                <td class="table__text">Действие</td>
+            </tr>
+            <tr class="table__line">
+                <td class="table__text">25</td>
+                <td class="table__text">Михаил</td>
+                <td class="table__text">+79999999999</td>
+                <td class="table__text">Дом</td>
+                <td class="table__text">Заезд</td>
+                <td class="table__text">Выезд</td>
+                <td class="table__text">Статус</td>
+                <td class="table__text">Действие</td>
+            </tr>
+          
+        </table>
+    </section>
+
+    <section class="editing container">
+        <h2 class="editing__title">Редактирование</h2>
+        <a href="#" class="editing__link">Работа с пользователями</a>
+        <a href="#" class="editing__link">Редактирование существующих элементов</a>
+    </section>
+    <footer class="footer container">
+        <div class="footer__content">
+            <a href="#" class="footer__logo logo">
+                <img src="assets/images/Logo.svg" alt="Логотип" class="footer__logo-image">
+            </a>
+            <div class="footer__right-side">
+                <nav class="footer__nav">
+                    <ul class="footer__menu">
+                        <li class="footer__item">
+                            <a href="" class="footer__link">Чем заняться?</a>
+                        </li>
+                        <li class="footer__item">
+                            <a href="" class="footer__link">Контакты</a>
+                        </li>
+                        <li class="footer__item">
+                            <a href="" class="footer__link">Проживание</a>
+                        </li>
+                        <li class="footer__item">
+                            <a href="" class="footer__link">Бани</a>
+                        </li>
+                        <li class="footer__item">
+                            <a href="" class="footer__link">Номера</a>
+                        </li>
+                        <li class="footer__item">
+                            <a href="" class="footer__link">Домики</a>
+                        </li>
+                        <li class="footer__item">
+                            <a href="" class="footer__link">Бронирование</a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="footer__contact">
+                    <h3 class="footer__contact-title">Свяжитесь с нами</h3>
+                    <div class="footer__social">
+                        <ul class="footer__social-list">
+                            <li class="footer__social-item">
+                                <a href="#" class="footer__social-link">vk</a>
+                            </li>
+                            <li class="footer__social-item">
+                                <a href="#" class="footer__social-link">tg</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="footer__phones">
+                        <div class="footer__phones-block">
+                            <h4 class="footer__phones-title">Для сотрудничества</h4>
+                            <a href="#" class="footer__phone">+79299999999</a>
+                        </div>
+                        <div class="footer__phones-block">
+                            <h4 class="footer__phones-title">Предварительная запись</h4>
+                            <a href="#" class="footer__phone">+79299999999</a>
+                        </div>
+                    </div>
+                    <p class="footer__work-time">Время работы: круглосуточно</p>
+                    
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
