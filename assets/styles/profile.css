@@ -1,0 +1,134 @@
+/* ===== ЛИЧНЫЙ КАБИНЕТ ===== */
+.profile {
+    margin: 3rem auto;
+}
+
+.profile__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.profile__title {
+    font-size: var(--h1-font-size);
+    margin: 0;
+}
+
+.profile__logout {
+    color: var(--main-color);
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--main-color);
+    border-radius: var(--border-radius);
+    transition: all 0.2s;
+}
+
+.profile__logout:hover {
+    background-color: var(--main-color);
+    color: white;
+}
+
+.profile__content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+
+/* Блок информации */
+.profile__info {
+    background: var(--bg-color);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.profile__subtitle {
+    font-size: var(--h3-font-size);
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #eee;
+}
+
+.profile__field {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.profile__field:last-of-type {
+    border-bottom: none;
+}
+
+.profile__label {
+    font-weight: 500;
+    color: #666;
+}
+
+.profile__value {
+    color: #333;
+}
+
+/* Последняя бронь */
+.profile__last-booking {
+    background: var(--bg-color);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.last-booking__title {
+    font-size: 1.25rem;
+    margin: 0 0 1rem 0;
+}
+
+.last-booking__dates {
+    margin-bottom: 0.75rem;
+}
+
+.last-booking__date {
+    color: #333;
+}
+
+.last-booking__guests,
+.last-booking__price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.last-booking__guests:last-of-type,
+.last-booking__price:last-of-type {
+    border-bottom: none;
+}
+
+.last-booking__label {
+    font-weight: 500;
+    color: #666;
+}
+
+.last-booking__value {
+    font-weight: 600;
+    color: var(--main-color);
+}
+
+/* Адаптив */
+@media (max-width: 768px) {
+    .profile__content {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .profile__header {
+        flex-direction: column;
+        text-align: center;
+    }
+}

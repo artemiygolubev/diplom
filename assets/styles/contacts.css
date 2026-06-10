@@ -14,3 +14,9 @@
     font-size: var(--h3-font-size);
     margin-bottom: 2.77rem;
 }
+
+@media (max-width: 1000px) {
+    .map__api{
+        width: 100%;
+    }
+}

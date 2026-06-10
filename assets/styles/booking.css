@@ -1,0 +1,362 @@
+/* ===== СТРАНИЦА БРОНИРОВАНИЯ ===== */
+.booking {
+    margin: 3rem auto;
+}
+
+.booking__back {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--main-color);
+    text-decoration: none;
+    margin-bottom: 2rem;
+}
+
+.booking__back:hover {
+    text-decoration: underline;
+}
+
+/* Десктоп: 3 колонки */
+.booking__grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 0.9fr;
+    gap: 2rem;
+    align-items: start;
+    margin-bottom: 3rem;
+}
+
+/* Фото */
+.booking__image {
+    width: 100%;
+    border-radius: var(--border-radius);
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+/* Информация о доме */
+.booking__info {
+    background: white;
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.booking__title {
+    font-size: var(--h2-font-size);
+    margin-bottom: 1.5rem;
+}
+
+.booking__features {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+}
+
+.booking__features-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.booking__feature {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: 1px solid var(--border-color);
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+    font-size: 0.875rem;
+    background: white;
+}
+
+.booking__feature img {
+    width: 18px;
+    height: 18px;
+}
+
+.booking__fields {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.booking__field {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.booking__label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #666;
+}
+
+.booking__input {
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    padding: 0.6rem 1rem;
+    font-size: 0.875rem;
+    width: 160px;
+}
+
+.booking__input:focus {
+    border-color: var(--main-color);
+    outline: none;
+}
+
+/* Карточка бронирования */
+.booking__card {
+    background-color: var(--main-color);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    color: white;
+}
+
+.booking__card-title {
+    font-size: 1.125rem;
+    margin-bottom: 1.5rem;
+}
+
+.booking__card-dates {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+}
+
+.booking__card-date {
+    text-align: left;
+}
+
+.booking__card-date--right {
+    text-align: right;
+}
+
+.booking__card-day {
+    display: block;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.booking__card-weekday {
+    font-size: 0.75rem;
+    opacity: 0.8;
+}
+
+.booking__card-price {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    font-size: 0.875rem;
+}
+
+.booking__card-total {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 0.875rem;
+}
+
+.booking__card-total strong {
+    font-size: 1.125rem;
+}
+
+.booking__card-btn {
+    width: 100%;
+    margin-top: 1.5rem;
+    background-color: var(--accent-color);
+    border: none;
+    padding: 0.7rem;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: var(--border-radius);
+}
+
+.booking__card-btn:hover {
+    background-color: #236b8a;
+}
+
+/* Персональные данные (на всю ширину) */
+.booking__personal {
+    background: white;
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.booking__personal-title {
+    font-size: var(--h3-font-size);
+    margin-bottom: 1.5rem;
+}
+
+.booking__personal-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.booking__personal-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.booking__checks {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.booking__checkbox {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    cursor: pointer;
+    font-size: 0.875rem;
+}
+
+.booking__checkbox input {
+    width: 1rem;
+    height: 1rem;
+    cursor: pointer;
+}
+
+/* ===== АДАПТИВ ===== */
+
+/* Планшеты (до 900px) — 2 колонки */
+@media (max-width: 900px) {
+    .booking__grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+        margin-bottom: 2rem;
+    }
+    
+    /* Карточка на всю ширину */
+    .booking__col:last-child {
+        grid-column: span 2;
+    }
+}
+
+/* Мобилки (до 768px) — 1 колонка, правильный порядок */
+@media (max-width: 768px) {
+    .booking {
+        margin: 2rem auto;
+    }
+    
+    .booking__back {
+        margin-bottom: 1.5rem;
+    }
+    
+    /* Переключаем на flex для управления порядком */
+    .booking__grid {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+        margin-bottom: 2rem;
+    }
+    
+    /* Принудительный порядок */
+    .booking__col:nth-child(1) {
+        order: 1; /* Фото */
+    }
+    
+    .booking__col:nth-child(2) {
+        order: 2; /* Информация о доме */
+    }
+    
+    .booking__col:nth-child(3) {
+        order: 4; /* Карточка бронирования (будет после персональных) */
+    }
+    
+    /* Персональные данные между информацией и карточкой */
+    .booking__personal {
+        order: 3;
+        margin-top: 0;
+    }
+    
+    /* Поля ввода на мобилке */
+    .booking__field {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .booking__input {
+        width: 100%;
+    }
+    
+    /* Сетка персональных данных в 1 колонку */
+    .booking__personal-grid {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+    
+    /* Чекбоксы на мобилке */
+    .booking__checkbox {
+        align-items: flex-start;
+    }
+    
+    .booking__checkbox input {
+        margin-top: 0.2rem;
+    }
+}
+
+/* Маленькие телефоны (до 480px) */
+@media (max-width: 480px) {
+    .booking__info,
+    .booking__card,
+    .booking__personal {
+        padding: 1rem;
+    }
+    
+    .booking__title {
+        font-size: 1.25rem;
+        margin-bottom: 1rem;
+    }
+    
+    .booking__feature {
+        font-size: 0.75rem;
+        padding: 0.3rem 0.7rem;
+    }
+    
+    .booking__feature img {
+        width: 14px;
+        height: 14px;
+    }
+    
+    .booking__label {
+        font-size: 0.8rem;
+    }
+    
+    .booking__input {
+        padding: 0.5rem 0.8rem;
+        font-size: 0.8rem;
+    }
+    
+    .booking__card-title {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+    
+    .booking__card-day {
+        font-size: 0.9rem;
+    }
+    
+    .booking__card-weekday {
+        font-size: 0.65rem;
+    }
+    
+    .booking__personal-title {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+    
+    .booking__checkbox span {
+        font-size: 0.75rem;
+    }
+}

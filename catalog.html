@@ -18,12 +18,16 @@
             </a>
     
             <nav class="header__nav">
+                <div class="close-burger"></div>
                 <ul class="header__menu">
                     <li class="header__menu-item">
-                        <a class="header__menu-link" href="#">Контакты</a>
+                        <a class="header__menu-link" href="contacts.html">Контакты</a>
                     </li>
                     <li class="header__menu-item header__menu-item--dropdown">
-                        <a href="#" class="header__menu-link header__menu-link--dropdown">Проживание</a>
+                        <a  
+                            href="catalog.html" 
+                            class="header__menu-link header__menu-link--dropdown">
+                            Проживание</a>
                         <img src="assets/images/chevron_icon.svg" alt="стрелочка" class="header__menu-img">
     
                         <ul class="dropdown-menu">
@@ -39,7 +43,10 @@
                         </ul>
                     </li>
                     <li class="header__menu-item header__menu-item--dropdown">
-                        <a href="#" class="header__menu-link header__menu-link--dropdown">Чем заняться</a>
+                        <a 
+                            href="categories.html" 
+                            class="header__menu-link header__menu-link--dropdown">
+                            Чем заняться</a>
                         <img src="assets/images/chevron_icon.svg" alt="стрелочка" class="header__menu-img">
     
                         <ul class="dropdown-menu">
@@ -69,14 +76,27 @@
                             </li>
                         </ul>
                     </li>
-                    <a href="№">Кабинет</a>
+                    <li class="header__menu-item">
+                        <a href="login.html" class="header__menu-link header__personal-link">
+                            <img 
+                                src="assets/images/my-account_icon.svg" 
+                                alt="иконка личного кабинета" 
+                                class="header__personal-img">
+                            <span class="header__personal-text">Личный кабинет</span>
+                        </a>
+                    </li>
                 </ul>
             </nav>
+            <div class="header__burger burger">
+                <span class="burger__element"></span>
+                <span class="burger__element"></span>
+                <span class="burger__element"></span>
+            </div>
         </div>
     </header>
     <section class="catalog container">
         <h1 class="catalog__title">Варианты проживания</h1>
-        <nav class="catalog__nav">
+        <!-- <nav class="catalog__nav">
             <ul class="catalog__filter-list">
                 <li class="catalog__filter-item">
                     <button class="catalog__filter-button">
@@ -112,9 +132,9 @@
                     </span>
                 </li>
             </ul>
-        </nav>
+        </nav> -->
         <div class="catalog__cards">
-            <div class="catalog__card card">
+            <div class="catalog__card card" data-href="product.html">
                 <div class="card__content">
                     <img src="assets/images/card_image.webp" alt="Картинка" class="card__image">
                     <h3 class="card__name">Название</h3>
@@ -129,7 +149,7 @@
                     <button class="card__button button" type="button">Подробнее</button>
                 </div>
             </div>
-            <div class="catalog__card card">
+            <div class="catalog__card card" data-href="product.html">
                 <div class="card__content">
                     <img src="assets/images/card_image.webp" alt="Картинка" class="card__image">
                     <h3 class="card__name">Название</h3>
@@ -144,7 +164,7 @@
                     <button class="card__button button" type="button">Подробнее</button>
                 </div>
             </div>
-            <div class="catalog__card card">
+            <div class="catalog__card card" data-href="product.html">
                 <div class="card__content">
                     <img src="assets/images/card_image.webp" alt="Картинка" class="card__image">
                     <h3 class="card__name">Название</h3>
@@ -159,7 +179,7 @@
                     <button class="card__button button" type="button">Подробнее</button>
                 </div>
             </div>
-            <div class="catalog__card card">
+            <div class="catalog__card card" data-href="product.html">
                 <div class="card__content">
                     <img src="assets/images/card_image.webp" alt="Картинка" class="card__image">
                     <h3 class="card__name">Название</h3>
@@ -174,7 +194,7 @@
                     <button class="card__button button" type="button">Подробнее</button>
                 </div>
             </div>
-            <div class="catalog__card card">
+            <div class="catalog__card card" data-href="product.html">
                 <div class="card__content">
                     <img src="assets/images/card_image.webp" alt="Картинка" class="card__image">
                     <h3 class="card__name">Название</h3>
@@ -193,32 +213,32 @@
     </section>
     <footer class="footer container">
         <div class="footer__content">
-            <a href="#" class="footer__logo logo">
+            <a href="index.html" class="footer__logo logo">
                 <img src="assets/images/Logo.svg" alt="Логотип" class="footer__logo-image">
             </a>
             <div class="footer__right-side">
                 <nav class="footer__nav">
                     <ul class="footer__menu">
                         <li class="footer__item">
-                            <a href="" class="footer__link">Чем заняться?</a>
+                            <a href="categories.html" class="footer__link">Чем заняться?</a>
                         </li>
                         <li class="footer__item">
-                            <a href="" class="footer__link">Контакты</a>
+                            <a href="contacts.html" class="footer__link">Контакты</a>
                         </li>
                         <li class="footer__item">
-                            <a href="" class="footer__link">Проживание</a>
+                            <a href="catalog.html" class="footer__link">Проживание</a>
                         </li>
                         <li class="footer__item">
-                            <a href="" class="footer__link">Бани</a>
+                            <a href="#" class="footer__link">Бани</a>
                         </li>
                         <li class="footer__item">
-                            <a href="" class="footer__link">Номера</a>
+                            <a href="#" class="footer__link">Номера</a>
                         </li>
                         <li class="footer__item">
-                            <a href="" class="footer__link">Домики</a>
+                            <a href="#" class="footer__link">Домики</a>
                         </li>
                         <li class="footer__item">
-                            <a href="" class="footer__link">Бронирование</a>
+                            <a href="#" class="footer__link">Бронирование</a>
                         </li>
                     </ul>
                 </nav>
@@ -250,5 +270,35 @@
             </div>
         </div>
     </footer>
+    <script src="assets/js/header.js"></script>
+    <script>
+document.addEventListener('DOMContentLoaded', function() {
+    const cards = document.querySelectorAll('.card');
+    
+    cards.forEach(card => {
+        let clickTimer = null;
+        
+        card.addEventListener('click', function(e) {
+            // Если кликнули по кнопке
+            if (e.target.closest('.card__button')) {
+                const href = this.dataset.href;
+                if (href) window.location.href = href;
+                return;
+            }
+            
+            // Задержка для проверки выделения
+            if (clickTimer) clearTimeout(clickTimer);
+            
+            clickTimer = setTimeout(() => {
+                const selection = window.getSelection();
+                if (!selection || selection.toString().length === 0) {
+                    const href = card.dataset.href;
+                    if (href) window.location.href = href;
+                }
+            }, 100);
+        });
+    });
+});
+    </script>
 </body>
 </html>

@@ -1,0 +1,140 @@
+.form {
+    border-radius: var(--border-radius);
+    background-color: var(--bg-color);
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, .25);
+    display: flex;
+    width: 60vw;
+    margin: 5.55rem auto;
+}
+
+.form__img {
+    background: url(../images/form_image.webp) center / cover;
+    width: 45%;
+    border-top-left-radius: var(--border-radius);
+    border-bottom-left-radius: var(--border-radius);
+}
+
+.form__body {
+    padding: 4rem 3.88rem;
+    width: 55%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1.66rem;
+}
+
+.form__title {
+    font-size: var(--h2-font-size);
+    align-self: center;
+}
+
+.form__text {
+    font-size: var(--font-size-base);
+    align-self: center;
+    text-align: center;
+}
+
+.form__container {
+    display: flex;
+    flex-direction: column;
+    gap: .55rem;
+}
+
+.form__label-input {
+    margin-left: .55rem;
+}
+
+.form__input {
+    border-radius: var(--border-radius);
+    border: 1px solid rgba(0, 0, 0, .20);
+    padding: .61rem 1.11rem;
+    font-size: var(--font-size-base);
+    width: 100%;
+    font-family: inherit;
+}
+
+.form__input:focus {
+    border-color: var(--main-color);
+    outline: none;
+}
+
+.form__checkbox {
+    appearance: none;
+    width: 1.11rem;
+    min-width: 1.11rem;
+    height: 1.11rem;
+    border: 1px solid var(--main-color);
+    border-radius: 5px;
+    background-color: #fff;
+    cursor: pointer;
+    margin: 0;
+    flex-shrink: 0;
+    transition: all .15s ease;
+}
+
+.form__checkbox:checked {
+    background-color: var(--main-color);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M20 6L9 17L4 12' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E");
+    background-size: 80%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.form__checkbox-label {
+    cursor: pointer;
+    line-height: 1.4;
+}
+
+/* ===== РЕГИСТРАЦИЯ: чекбокс с согласием ===== */
+.registration__personal-agree {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+}
+
+.registration__remember-label {
+    flex: 1;
+    cursor: pointer;
+    line-height: 1.4;
+}
+.form__button {
+    border: none;
+    background: var(--accent-color);
+    padding: .55rem 0;
+}
+
+/* ===== ОШИБКИ ФОРМ ===== */
+.form__error {
+    color: #dc3545;
+    font-size: 0.75rem;
+    margin-top: 0.25rem;
+    margin-left: 0.5rem;
+}
+
+.form__input.error {
+    border-color: #dc3545;
+}
+
+.form__input.valid {
+    border-color: #28a745;
+}
+
+.form__checkbox.error {
+    border-color: #dc3545;
+}
+
+
+@media (max-width: 1000px) {
+    .form {
+        box-shadow: 0 0 4px rgba(0, 0, 0, .25);
+        width: 85vw;
+    }
+    .form__img {
+        display: none;
+    }
+    .form__body {
+        width: 100%;
+        padding: 2rem;
+    }
+}

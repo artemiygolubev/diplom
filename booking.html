@@ -79,51 +79,164 @@
             </nav>
         </div>
     </header>
-    <section class="booking container">
-        <div class="booking__form">
-            <a href="#" class="booking__back-link">Вернуться назад</a>
-            
-            <section class="booking__main-form">
-                <img src="" alt="фото дома" class="booking__img">
-                <div class="booking__form-left-side">
-                    <h3 class="booking__house-name">Дом</h3>
-                    <div class="booking__house-advantages"></div>
-                    <form action="" method="post" class="booking__form">
+<section class="booking container">
+    <a href="catalog.html" class="booking__back">← Вернуться к выбору</a>
 
-                    </form>
-                </div>
-            </section>
+    <!-- Десктоп: 3 колонки -->
+    <div class="booking__grid">
+        <!-- Колонка 1: Фото -->
+        <div class="booking__col">
+            <div class="booking__gallery">
+                <img src="assets/images/product_image.webp" alt="Дом" class="booking__image">
+            </div>
         </div>
-        <div class="booking__summary"></div>
-    </section>
+
+        <!-- Колонка 2: Информация о доме -->
+        <div class="booking__col">
+            <div class="booking__info">
+                <h1 class="booking__title">Дом</h1>
+                
+                <div class="booking__features">
+                    <div class="booking__features-row">
+                        <span class="booking__feature">
+                            <img src="assets/images/users_icon.svg" alt="Гости">
+                            4 человека
+                        </span>
+                        <span class="booking__feature">
+                            <img src="assets/images/wifi_icon.svg" alt="Wi-Fi">
+                            Wi-Fi
+                        </span>
+                        <span class="booking__feature">
+                            <img src="assets/images/tv_icon.svg" alt="ТВ">
+                            Телевизор
+                        </span>
+                    </div>
+                    <div class="booking__features-row">
+                        <span class="booking__feature">
+                            <img src="assets/images/bed_icon.svg" alt="Спальни">
+                            2 спальни
+                        </span>
+                        <span class="booking__feature">
+                            <img src="assets/images/air-conditioning_icon.svg" alt="Кондиционер">
+                            Кондиционер
+                        </span>
+                        <span class="booking__feature">
+                            <img src="assets/images/Bath_icon.svg" alt="Ванная">
+                            Ванная
+                        </span>
+                    </div>
+                </div>
+
+                <div class="booking__fields">
+                    <div class="booking__field">
+                        <label class="booking__label">Количество гостей</label>
+                        <input type="number" min="1" max="10" value="2" class="booking__input">
+                    </div>
+                    <div class="booking__field">
+                        <label class="booking__label">Дата заезда</label>
+                        <input type="date" class="booking__input">
+                    </div>
+                    <div class="booking__field">
+                        <label class="booking__label">Дата выезда</label>
+                        <input type="date" class="booking__input">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Колонка 3: Карточка бронирования -->
+        <div class="booking__col">
+            <div class="booking__card">
+                <h3 class="booking__card-title">Ваше бронирование</h3>
+                <div class="booking__card-dates">
+                    <div class="booking__card-date">
+                        <span class="booking__card-day">18 апреля</span>
+                        <span class="booking__card-weekday">Понедельник</span>
+                    </div>
+                    <div class="booking__card-date booking__card-date--right">
+                        <span class="booking__card-day">20 апреля</span>
+                        <span class="booking__card-weekday">Среда</span>
+                    </div>
+                </div>
+                <div class="booking__card-price">
+                    <span class="booking__card-label">Стоимость номера</span>
+                    <span class="booking__card-value">5 000 ₽/ночь</span>
+                </div>
+                <div class="booking__card-total">
+                    <span>Итого:</span>
+                    <strong>10 000 ₽</strong>
+                </div>
+                <button class="booking__card-btn button">Оплатить</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Персональные данные (на всю ширину, под тремя колонками) -->
+    <div class="booking__personal">
+        <h2 class="booking__personal-title">Персональные данные</h2>
+        <div class="booking__personal-grid">
+            <div class="booking__personal-field">
+                <label class="booking__label">Фамилия</label>
+                <input type="text" class="booking__input">
+            </div>
+            <div class="booking__personal-field">
+                <label class="booking__label">Имя</label>
+                <input type="text" class="booking__input">
+            </div>
+            <div class="booking__personal-field">
+                <label class="booking__label">Отчество</label>
+                <input type="text" class="booking__input">
+            </div>
+            <div class="booking__personal-field">
+                <label class="booking__label">Номер телефона</label>
+                <input type="tel" class="booking__input">
+            </div>
+            <div class="booking__personal-field">
+                <label class="booking__label">Электронная почта</label>
+                <input type="email" class="booking__input">
+            </div>
+        </div>
+
+        <div class="booking__checks">
+            <label class="booking__checkbox">
+                <input type="checkbox"> 
+                <span>Я даю согласие на обработку персональных данных</span>
+            </label>
+            <label class="booking__checkbox">
+                <input type="checkbox"> 
+                <span>Я согласен с правилами сервиса</span>
+            </label>
+        </div>
+    </div>
+</section>
     <footer class="footer container">
         <div class="footer__content">
-            <a href="#" class="footer__logo logo">
+            <a href="index.html" class="footer__logo logo">
                 <img src="assets/images/Logo.svg" alt="Логотип" class="footer__logo-image">
             </a>
             <div class="footer__right-side">
                 <nav class="footer__nav">
                     <ul class="footer__menu">
                         <li class="footer__item">
-                            <a href="" class="footer__link">Чем заняться?</a>
+                            <a href="categories.html" class="footer__link">Чем заняться?</a>
                         </li>
                         <li class="footer__item">
-                            <a href="" class="footer__link">Контакты</a>
+                            <a href="contacts.html" class="footer__link">Контакты</a>
                         </li>
                         <li class="footer__item">
-                            <a href="" class="footer__link">Проживание</a>
+                            <a href="catalog.html" class="footer__link">Проживание</a>
                         </li>
                         <li class="footer__item">
-                            <a href="" class="footer__link">Бани</a>
+                            <a href="#" class="footer__link">Бани</a>
                         </li>
                         <li class="footer__item">
-                            <a href="" class="footer__link">Номера</a>
+                            <a href="#" class="footer__link">Номера</a>
                         </li>
                         <li class="footer__item">
-                            <a href="" class="footer__link">Домики</a>
+                            <a href="#" class="footer__link">Домики</a>
                         </li>
                         <li class="footer__item">
-                            <a href="" class="footer__link">Бронирование</a>
+                            <a href="#" class="footer__link">Бронирование</a>
                         </li>
                     </ul>
                 </nav>
@@ -155,5 +268,4 @@
             </div>
         </div>
     </footer>
-</body>
 </html>

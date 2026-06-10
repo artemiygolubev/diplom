@@ -46,14 +46,14 @@
 
 .catalog__cards {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr));
     gap: 1.11rem;
 }
 .card {
     border-radius: var(--border-radius);
     box-shadow: 0 0 8px rgba(0, 0, 0, .25);
     padding: 1.11rem 0.95rem;
-    max-width: 560px;
+    max-width: 100%;
 }
 .card__image {
     width: 100%;
@@ -85,4 +85,19 @@
     background-color: var(--accent-color);
     border: none;
     padding: 1.6rem 4.22rem;
+}
+
+.card {
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card__button {
+    position: relative;
+    z-index: 2;
 }

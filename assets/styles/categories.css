@@ -9,6 +9,7 @@
 .banner__content {
     display: flex;
     flex-direction: column;
+    width: 80%;
     gap: 4.44rem;
 }
 .banner__title {
@@ -30,7 +31,7 @@
 }
 .categories__cards {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(350px,1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%,350px),1fr));
     gap: 1.11rem;
 }
 .categories-card {

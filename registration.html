@@ -1,31 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="assets/styles/global.css">
     <link rel="stylesheet" href="assets/styles/header.css">
-    <link rel="stylesheet" href="assets/styles/login.css">
+    <link rel="stylesheet" href="assets/styles/registration.css">
     <link rel="stylesheet" href="assets/styles/footer.css">
     <title>Document</title>
 </head>
+
 <body>
     <header class="header">
-        <div class="header__container container">   
+        <div class="header__container container">
             <a href="index.html" class="header__logo logo">
                 <img src="assets/images/Logo.svg" alt="Логотип" class="logo__image">
                 <span class="logo__text">Волна</span>
             </a>
-    
+
             <nav class="header__nav">
+                <div class="close-burger"></div>
                 <ul class="header__menu">
                     <li class="header__menu-item">
-                        <a class="header__menu-link" href="#">Контакты</a>
+                        <a class="header__menu-link" href="contacts.html">Контакты</a>
                     </li>
                     <li class="header__menu-item header__menu-item--dropdown">
-                        <a href="catalog.html" class="header__menu-link header__menu-link--dropdown">Проживание</a>
+                        <a href="catalog.html" class="header__menu-link header__menu-link--dropdown">
+                            Проживание</a>
                         <img src="assets/images/chevron_icon.svg" alt="стрелочка" class="header__menu-img">
-    
+
                         <ul class="dropdown-menu">
                             <li class="dropdown-menu__item">
                                 <a href="#" class="dropdown-menu__link">Домики</a>
@@ -39,9 +43,10 @@
                         </ul>
                     </li>
                     <li class="header__menu-item header__menu-item--dropdown">
-                        <a href="#" class="header__menu-link header__menu-link--dropdown">Чем заняться</a>
+                        <a href="categories.html" class="header__menu-link header__menu-link--dropdown">
+                            Чем заняться</a>
                         <img src="assets/images/chevron_icon.svg" alt="стрелочка" class="header__menu-img">
-    
+
                         <ul class="dropdown-menu">
                             <li class="dropdown-menu__item">
                                 <a href="#" class="dropdown-menu__link">Бани</a>
@@ -69,135 +74,111 @@
                             </li>
                         </ul>
                     </li>
+                    <li class="header__menu-item">
+                        <a href="login.html" class="header__menu-link header__personal-link">
+                            <img src="assets/images/my-account_icon.svg" alt="иконка личного кабинета"
+                                class="header__personal-img">
+                            <span class="header__personal-text">Личный кабинет</span>
+                        </a>
+                    </li>
                 </ul>
             </nav>
+            <div class="header__burger burger">
+                <span class="burger__element"></span>
+                <span class="burger__element"></span>
+                <span class="burger__element"></span>
+            </div>
         </div>
     </header>
     <section class="registration form">
         <div class="form__img"></div>
-        <form action="" method="post" class="form__body registration__form">
+        <form action="" method="post" class="form__body registration__form" id="registrationForm" novalidate>
             <h2 class="form__title">Регистрация</h2>
             <p class="form__text">
-                Сохраняйте даты, 
-                смотрите историю и возвращайтесь 
+                Сохраняйте даты,
+                смотрите историю и возвращайтесь
                 к нам снова
             </p>
 
             <div class="registration__container form__container">
-                <label 
-                    for="userName" 
-                    class="registration__label-input form__label-input">
-                    Имя
-                </label>
-                <input type="text" 
-                       name="name" 
-                       class="registration__input form__input" 
-                       id="userName"
-                >
+                <label for="userName" class="registration__label-input form__label-input">Имя</label>
+                <input type="text" name="name" class="registration__input form__input" id="userName" required>
+                <div class="form__error" id="nameError"></div>
             </div>
 
             <div class="registration__container form__container">
-                <label 
-                    for="userPhone" 
-                    class="login__label-input form__label-input">
-                    Номер телефона
-                </label>
-                <input 
-                    type="text" 
-                    name="phone" 
-                    class="login__input form__input" 
-                    id="userPhone">
+                <label for="userPhone" class="registration__label-input form__label-input">Номер телефона</label>
+                <input type="tel" name="phone" class="registration__input form__input" id="userPhone" required
+                    placeholder="+7 900 123 45 67">
+                <div class="form__error" id="phoneError"></div>
             </div>
 
             <div class="registration__container form__container">
-                <label 
-                    for="userLogin" 
-                    class="login__label-input form__label-input">
-                    Логин
-                </label>
-                <input 
-                    type="text" 
-                    name="login" 
-                    class="registration__input form__input" 
-                    id="userLogin">
+                <label for="userEmail" class="registration__label-input form__label-input">Электронная почта (она же
+                    логин)</label>
+                <input type="email" name="email" class="registration__input form__input" id="userEmail" required>
+                <div class="form__error" id="emailError"></div>
             </div>
 
             <div class="registration__container form__container">
-                <label 
-                    for="userPassword" 
-                    class="registration__label-input form__label-input">
-                    Пароль
-                </label>
-                <input 
-                    type="password" 
-                    name="password" 
-                    class="registration__input form__input" 
-                    id="userPassword">
+                <label for="userPassword" class="registration__label-input form__label-input">Пароль</label>
+                <input type="password" name="password" class="registration__input form__input" id="userPassword"
+                    required>
+                <div class="form__error" id="passwordError"></div>
             </div>
 
             <div class="registration__container form__container">
-                <label 
-                    for="userPasswordConfirm" 
-                    class="registration__label-input form__label-input">
-                    Повторите пароль
-                </label>
-                <input 
-                    type="password" 
-                    name="passwordConfirm" 
-                    class="registration__input form__input" 
-                    id="userPasswordConfirm">
+                <label for="userPasswordConfirm" class="registration__label-input form__label-input">Повторите
+                    пароль</label>
+                <input type="password" name="passwordConfirm" class="registration__input form__input"
+                    id="userPasswordConfirm" required>
+                <div class="form__error" id="confirmError"></div>
             </div>
 
             <div class="registration__options form__options">
                 <div class="registration__personal-agree">
-                    <input 
-                        type="checkbox" 
-                        name="agree" 
-                        class="login__checkbox form__checkbox" 
-                        id="rememberCheckbox">
-                    <label 
-                        for="rememberCheckbox" 
-                        class="login__remember-label form__checkbox-label">
-                        Согласен на обработку персональных данных
+                    <input type="checkbox" name="agree" class="registration__checkbox form__checkbox" id="agreeCheckbox"
+                        required>
+                    <label for="agreeCheckbox" class="registration__remember-label form__checkbox-label">
+                        Согласен на обработку данных
                     </label>
                 </div>
+                <div class="form__error" id="agreeError"></div>
             </div>
 
-            <button 
-                type="submit" 
-                class="registration__button button form__button">
+            <button type="submit" class="registration__button button form__button">
                 Зарегистрироваться
             </button>
         </form>
     </section>
     <footer class="footer container">
         <div class="footer__content">
-            <a href="#" class="footer__logo logo">
+            <a href="index.html" class="footer__logo logo">
                 <img src="assets/images/Logo.svg" alt="Логотип" class="footer__logo-image">
             </a>
             <div class="footer__right-side">
                 <nav class="footer__nav">
                     <ul class="footer__menu">
                         <li class="footer__item">
-                            <a href="" class="footer__link">Чем заняться?</a>
+                            <a href="categories.html" class="footer__link">Чем заняться?</a>
                         </li>
                         <li class="footer__item">
-                            <a href="" class="footer__link">Контакты</a>
+                            <a href="contacts.html" class="footer__link">Контакты</a>
                         </li>
                         <li class="footer__item">
-                            <a href="" class="footer__link">Проживание</a>
+                            <a href="catalog.html" class="footer__link">Проживание</a>
                         </li>
                         <li class="footer__item">
-                            <a href="" class="footer__link">Бани</a>
+                            <a href="#" class="footer__link">Бани</a>
                         </li>
                         <li class="footer__item">
-                            <a href="" class="footer__link">Номера</a>
+                            <a href="#" class="footer__link">Номера</a>
                         </li>
                         <li class="footer__item">
-                            <a href="" class="footer__link">Домики</a>
+                            <a href="#" class="footer__link">Домики</a>
                         </li>
                         <li class="footer__item">
-                            <a href="" class="footer__link">Бронирование</a>
+                            <a href="#" class="footer__link">Бронирование</a>
                         </li>
                     </ul>
                 </nav>
@@ -224,10 +205,13 @@
                         </div>
                     </div>
                     <p class="footer__work-time">Время работы: круглосуточно</p>
-                    
+
                 </div>
             </div>
         </div>
     </footer>
+    <script src="assets/js/header.js"></script>
+    <script src="assets/js/registration.js"></script>
 </body>
+
 </html>

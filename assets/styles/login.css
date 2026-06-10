@@ -11,13 +11,13 @@
 .form__img{
     background: url(../images/form_image.webp) center / cover;
 
-    width: 60%;
+    width: 45%;
     border-top-left-radius: var(--border-radius);
     border-bottom-left-radius: var(--border-radius);
 }
 .form__body {
     padding: 4rem 3.88rem;
-    width: 60%;
+    width: 55%;
     display: flex;
     justify-content: center;
     flex-direction: column;
@@ -58,11 +58,16 @@
 }
 .login__options {
     justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
 }
 .login__remember-password {
-    display: flex;
+    display: inline-flex;
     align-items: center;
     gap: .55rem;
+}
+.form__checkbox-label {
+    text-align: center;
 }
 .form__checkbox {
     appearance: none;
@@ -93,4 +98,37 @@
 .login__register-link {
     display: inline-flex;
     color: var(--main-color);
+}
+
+
+
+/* ===== ОШИБКИ ФОРМ ===== */
+.form__error {
+    color: #dc3545;
+    font-size: 0.75rem;
+    margin-top: 0.25rem;
+    margin-left: 0.5rem;
+}
+
+.form__input.error {
+    border-color: #dc3545;
+}
+
+.form__input.valid {
+    border-color: #28a745;
+}
+@media (max-width: 1000px) {
+    .form{
+        box-shadow: 0 0 4px rgba(0, 0, 0, .25);
+        width: 85vw;
+        /* padding: 2rem; */
+        /* padding: 0 10%; */
+    }
+    .form__img {
+        display: none;
+    }
+    .form__body {
+        width: 100%;
+        padding: 2rem;
+    }
 }

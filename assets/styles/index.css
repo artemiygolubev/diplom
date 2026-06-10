@@ -114,6 +114,7 @@
     /* height: clamp(320px, 48vh, 590px); */
     display: flex;
     align-items: flex-end;
+    cursor: pointer;
 }
 .card__content {
     padding: 1.66rem 1.11rem;
